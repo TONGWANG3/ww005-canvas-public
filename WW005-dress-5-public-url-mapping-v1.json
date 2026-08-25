@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "ww005-dress-5-public-url-mapping-v1",
+  "heroModelId": "WW-005",
+  "repository": "https://github.com/TONGWANG3/ww005-canvas-public",
+  "immutableCommit": "6992d88f77115b32ae05189159c1fc3b7a162928",
+  "assetCount": 5,
+  "publicGetVerification": {
+    "verifiedAt": "2026-08-25",
+    "httpStatus": 200,
+    "authenticationRequired": false,
+    "queryStringRequired": false,
+    "contentType": "image/png",
+    "contentHashVerified": true
+  },
+  "assets": [
+    {
+      "canvasId": "DISPLAY_FRONT_NEUTRAL",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-DISPLAY-01/display-front-neutral.png",
+      "contentHash": "27203215d469f870ec4ae093bf96174524572043580f957f6823f6c3c9009c33",
+      "width": 376,
+      "height": 1024,
+      "supportedCategories": ["BOTTOM", "DRESS"]
+    },
+    {
+      "canvasId": "DISPLAY_FRONT_WEIGHT_SHIFT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-DISPLAY-01/display-front-weight-shift.png",
+      "contentHash": "210300550e9902843785d28e901c703d030ce8f7d8b3b1360e54debb9411cb36",
+      "width": 376,
+      "height": 1024,
+      "supportedCategories": ["BOTTOM", "DRESS"]
+    },
+    {
+      "canvasId": "CASUAL_RELAXED_FRONT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-CASUAL-01/casual-relaxed-front.png",
+      "contentHash": "e1958762fa160aa2c107b08440682242547b6666db329c3d7ba471c31d80bcd3",
+      "width": 376,
+      "height": 1024,
+      "supportedCategories": ["BOTTOM", "DRESS"]
+    },
+    {
+      "canvasId": "GLAMOUR_CONTRAPPOSTO",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-GLAMOUR-01/glamour-contrapposto.png",
+      "contentHash": "56615fd78712558e1ab6c03806b9fd434ba333fc004e22e65c8c7381a3102abd",
+      "width": 376,
+      "height": 1024,
+      "supportedCategories": ["BOTTOM", "DRESS"]
+    },
+    {
+      "canvasId": "GLAMOUR_RUNWAY_FRONT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-GLAMOUR-01/glamour-runway-front.png",
+      "contentHash": "c440ae912baf0f2b485fe034fe946e984f13136e20508333521dd4908bc625fc",
+      "width": 376,
+      "height": 1024,
+      "supportedCategories": ["BOTTOM", "DRESS"]
+    }
+  ]
+}
