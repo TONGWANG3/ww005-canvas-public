@@ -1,0 +1,99 @@
+---
+schemaVersion: pose-pack-v1
+posePackId: POSE-RENDER-READY-FULL-COVERAGE-01
+heroModelId: WW-005
+version: 1.0.0
+purpose: FULL_COVERAGE_TOP_OUTERWEAR
+poses:
+- poseId: TOP_HALF_FRONT
+  asset:
+    path: TOP_HALF_FRONT.png
+    width: 1086
+    height: 1448
+    sha256: 1226beb0af30220a41bba03f78cec25a26015a231d8aba2b9d572d9531b3cda6
+  taxonomy:
+    view: FRONT
+    action: STATIC_STANDING
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+- poseId: TOP_HALF_FRONT_THREE_QUARTER
+  asset:
+    path: TOP_HALF_FRONT_THREE_QUARTER.png
+    width: 1086
+    height: 1448
+    sha256: d51e0c8bcfb59b8d1acc6fe4a8154960aef0a47ce796056865204192991403af
+  taxonomy:
+    view: FRONT_THREE_QUARTER
+    action: STATIC_STANDING
+  riskLevel: MEDIUM
+  evaluationStatus: EVAL_READY
+- poseId: TOP_HALF_BACK_THREE_QUARTER
+  asset:
+    path: TOP_HALF_BACK_THREE_QUARTER.png
+    width: 1086
+    height: 1448
+    sha256: dc92e0911e70ba38aa44403a3f8572de7a9868cb745fdeedbf68bf27d6793204
+  taxonomy:
+    view: BACK_THREE_QUARTER
+    action: STATIC_STANDING
+  riskLevel: MEDIUM
+  evaluationStatus: EVAL_READY
+- poseId: TOP_THREE_QUARTER_FRONT
+  asset:
+    path: TOP_THREE_QUARTER_FRONT.png
+    width: 1086
+    height: 1448
+    sha256: ee115ccb4d044f8d695b54a7ca3d90174a0d8b97283a2bf36889c11739c96831
+  taxonomy:
+    view: FRONT
+    action: STATIC_STANDING
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+- poseId: OUTERWEAR_THREE_QUARTER_FRONT
+  asset:
+    path: OUTERWEAR_THREE_QUARTER_FRONT.png
+    width: 1086
+    height: 1448
+    sha256: d809793d52a6af10074951055bfbdddcc32abb0e4c655257b390fbb2f2544465
+  taxonomy:
+    view: FRONT
+    action: STATIC_STANDING
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+- poseId: OUTERWEAR_THREE_QUARTER_FRONT_THREE_QUARTER
+  asset:
+    path: OUTERWEAR_THREE_QUARTER_FRONT_THREE_QUARTER.png
+    width: 1085
+    height: 1450
+    sha256: 81fdd43a7687ee2dfdf88111365b3d805452f51481c1bf8bec1dc555f36cea6c
+  taxonomy:
+    view: FRONT_THREE_QUARTER
+    action: STATIC_STANDING
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+- poseId: OUTERWEAR_THREE_QUARTER_BACK_THREE_QUARTER
+  asset:
+    path: OUTERWEAR_THREE_QUARTER_BACK_THREE_QUARTER.png
+    width: 1086
+    height: 1448
+    sha256: 9974752695a5e9a53c8080309393498ffa14fe11e3a366ba5a226424d2456414
+  taxonomy:
+    view: BACK_THREE_QUARTER
+    action: STATIC_STANDING
+  riskLevel: MEDIUM
+  evaluationStatus: EVAL_READY
+- poseId: FULL_BODY_BACK_THREE_QUARTER_STANDARD
+  asset:
+    path: FULL_BODY_BACK_THREE_QUARTER_STANDARD-v2.png
+    width: 1086
+    height: 1448
+    sha256: 8c2cd548252f3268e6efc864045cd5bbdbbb9cb661b9558106fbb81ae2fe534d
+  taxonomy:
+    view: BACK_THREE_QUARTER
+    action: STATIC_STANDING
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+selectionPolicy:
+  runtimeSelectableStatus: EVAL_READY
+  fullProductRequired: false
+  contactSheetSelectable: false
