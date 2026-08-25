@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "ww005-public-canvas-url-mapping-v1",
+  "heroModelId": "WW-005",
+  "repository": "https://github.com/TONGWANG3/ww005-canvas-public",
+  "immutableCommit": "668f88260c065aecf1182bb0a1d116326eb0fdef",
+  "assetCount": 10,
+  "publicGetVerification": {
+    "verifiedAt": "2026-08-25",
+    "httpStatus": 200,
+    "authenticationRequired": false,
+    "queryStringRequired": false,
+    "contentHashVerified": true
+  },
+  "assets": [
+    {
+      "canvasId": "TOP_HALF_FRONT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/TOP_HALF_FRONT.png",
+      "contentHash": "1226beb0af30220a41bba03f78cec25a26015a231d8aba2b9d572d9531b3cda6",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["TOP"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "TOP_HALF_FRONT_THREE_QUARTER",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/TOP_HALF_FRONT_THREE_QUARTER.png",
+      "contentHash": "d51e0c8bcfb59b8d1acc6fe4a8154960aef0a47ce796056865204192991403af",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["TOP"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "TOP_HALF_BACK_THREE_QUARTER",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/TOP_HALF_BACK_THREE_QUARTER.png",
+      "contentHash": "dc92e0911e70ba38aa44403a3f8572de7a9868cb745fdeedbf68bf27d6793204",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["TOP"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "TOP_THREE_QUARTER_FRONT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/TOP_THREE_QUARTER_FRONT.png",
+      "contentHash": "ee115ccb4d044f8d695b54a7ca3d90174a0d8b97283a2bf36889c11739c96831",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["TOP", "OUTERWEAR"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "OUTERWEAR_THREE_QUARTER_FRONT",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/OUTERWEAR_THREE_QUARTER_FRONT.png",
+      "contentHash": "d809793d52a6af10074951055bfbdddcc32abb0e4c655257b390fbb2f2544465",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["OUTERWEAR"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "OUTERWEAR_THREE_QUARTER_FRONT_THREE_QUARTER",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/OUTERWEAR_THREE_QUARTER_FRONT_THREE_QUARTER.png",
+      "contentHash": "81fdd43a7687ee2dfdf88111365b3d805452f51481c1bf8bec1dc555f36cea6c",
+      "width": 1085,
+      "height": 1450,
+      "supportedCategories": ["OUTERWEAR"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "OUTERWEAR_THREE_QUARTER_BACK_THREE_QUARTER",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/OUTERWEAR_THREE_QUARTER_BACK_THREE_QUARTER.png",
+      "contentHash": "9974752695a5e9a53c8080309393498ffa14fe11e3a366ba5a226424d2456414",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["OUTERWEAR"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "FULL_BODY_BACK_THREE_QUARTER_STANDARD",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-RENDER-READY-FULL-COVERAGE-01/FULL_BODY_BACK_THREE_QUARTER_STANDARD-v2.png",
+      "contentHash": "8c2cd548252f3268e6efc864045cd5bbdbbb9cb661b9558106fbb81ae2fe534d",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["BOTTOM", "DRESS", "SET", "BODYSUIT"],
+      "reviewStatus": "EVAL_READY"
+    },
+    {
+      "canvasId": "SET_FULL_BODY_FRONT_REVIEW_V1",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-SET-01/set-full-body-front.png",
+      "contentHash": "302e544b6d0fa06245fa8a65afdf3f0b738653e305ca05857abe97cc4851aaf4",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["SET"],
+      "supportedComponentLayouts": ["TOP_BOTTOM"],
+      "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+    },
+    {
+      "canvasId": "SET_FULL_BODY_FRONT_THREE_QUARTER_REVIEW_V1",
+      "stableUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/668f88260c065aecf1182bb0a1d116326eb0fdef/canvases/POSE-SET-01/set-full-body-front-three-quarter.png",
+      "contentHash": "f94c0da1c3bbd89fb2331f411c453a0af91bdc02f8cebb18879a4f78f9dd07ec",
+      "width": 1086,
+      "height": 1448,
+      "supportedCategories": ["SET"],
+      "supportedComponentLayouts": ["TOP_BOTTOM"],
+      "reviewStatus": "DRAFT_REVIEW_REQUIRED"
+    }
+  ]
+}
