@@ -20,7 +20,9 @@
   },
   "verification": {
     "verifiedAt": "2026-08-25",
-    "allAssetsHumanReviewed": true,
+    "allAssetsHumanReviewed": false,
+    "humanReviewedAssetCount": 13,
+    "reviewRequiredAssetCount": 2,
     "contentHashVerified": true,
     "primaryAndFallbackCdnPrewarmed": true,
     "verifiedUrlCount": 45,
