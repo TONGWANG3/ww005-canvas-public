@@ -20,9 +20,9 @@
   },
   "verification": {
     "verifiedAt": "2026-08-25",
-    "allAssetsHumanReviewed": false,
-    "humanReviewedAssetCount": 13,
-    "reviewRequiredAssetCount": 2,
+    "allAssetsHumanReviewed": true,
+    "humanReviewedAssetCount": 15,
+    "reviewRequiredAssetCount": 0,
     "contentHashVerified": true,
     "primaryAndFallbackCdnPrewarmed": true,
     "verifiedUrlCount": 45,
@@ -190,7 +190,7 @@
       "supportedComponentLayouts": [
         "TOP_BOTTOM"
       ],
-      "reviewStatus": "DRAFT_REVIEW_REQUIRED",
+      "reviewStatus": "HUMAN_REVIEWED",
       "sourceUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front.png",
       "stableUrl": "https://cdn.jsdelivr.net/gh/TONGWANG3/ww005-canvas-public@6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front.png",
       "runtimeUrl": "https://cdn.jsdelivr.net/gh/TONGWANG3/ww005-canvas-public@6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front.png",
@@ -211,7 +211,7 @@
       "supportedComponentLayouts": [
         "TOP_BOTTOM"
       ],
-      "reviewStatus": "DRAFT_REVIEW_REQUIRED",
+      "reviewStatus": "HUMAN_REVIEWED",
       "sourceUrl": "https://raw.githubusercontent.com/TONGWANG3/ww005-canvas-public/6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front-three-quarter.png",
       "stableUrl": "https://cdn.jsdelivr.net/gh/TONGWANG3/ww005-canvas-public@6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front-three-quarter.png",
       "runtimeUrl": "https://cdn.jsdelivr.net/gh/TONGWANG3/ww005-canvas-public@6992d88f77115b32ae05189159c1fc3b7a162928/canvases/POSE-SET-01/set-full-body-front-three-quarter.png",
