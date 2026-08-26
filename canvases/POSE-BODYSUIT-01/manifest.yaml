@@ -1,0 +1,49 @@
+---
+schemaVersion: pose-pack-v1
+posePackId: POSE-BODYSUIT-01
+heroModelId: WW-005
+version: 1.0.0-spike
+purpose: BODYSUIT_FRONT_FULL_BODY_AND_LONG_COAT_COVERAGE
+productionEligible: false
+publishEligible: false
+poses:
+- poseId: BODYSUIT_STRUCTURE_FRONT_V1
+  asset:
+    path: bodysuit-full-body-front.jpg
+    width: 1086
+    height: 1448
+    sha256: ead4b39df9c7e9d54b34bf19856d94f363e65444448bd74ece078649290b2eee
+  taxonomy:
+    view: FRONT
+    action: STATIC_STANDING
+  framing: FULL_BODY
+  supportedCategories: [TOP, BODYSUIT, ONE_PIECE, OUTERWEAR]
+  supportedProductSubtypes: [BODYSUIT, COAT]
+  supportedWearingModes: [FULL_TORSO_ONE_PIECE, LAYERED_OUTER]
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+  reviewDecision: SPIKE_APPROVE
+  reviewBasis: USER_REQUESTED_CODEX_VISUAL_QA
+- poseId: BODYSUIT_STRUCTURE_FRONT_THREE_QUARTER_V1
+  asset:
+    path: bodysuit-full-body-front-three-quarter.jpg
+    width: 1086
+    height: 1448
+    sha256: d5f4e354b0aa8bf6d086fbef62b148cd875044c3fae8a9e390bd83627292f1b4
+  taxonomy:
+    view: FRONT_THREE_QUARTER
+    action: STATIC_STANDING
+  framing: FULL_BODY
+  supportedCategories: [TOP, BODYSUIT, ONE_PIECE, OUTERWEAR]
+  supportedProductSubtypes: [BODYSUIT, COAT]
+  supportedWearingModes: [FULL_TORSO_ONE_PIECE, LAYERED_OUTER]
+  riskLevel: LOW
+  evaluationStatus: EVAL_READY
+  reviewDecision: SPIKE_APPROVE
+  reviewBasis: USER_REQUESTED_CODEX_VISUAL_QA
+selectionPolicy:
+  runtimeSelectableStatus: EVAL_READY
+  requiredReviewDecision: SPIKE_APPROVE
+  publicUrlRequired: true
+  fullProductRequired: true
+  contactSheetSelectable: false
