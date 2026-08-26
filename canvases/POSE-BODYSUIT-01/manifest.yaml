@@ -17,7 +17,7 @@ poses:
     view: FRONT
     action: STATIC_STANDING
   framing: FULL_BODY
-  supportedCategories: [TOP, BODYSUIT, ONE_PIECE, OUTERWEAR]
+  supportedCategories: [BODYSUIT, COAT]
   supportedProductSubtypes: [BODYSUIT, COAT]
   supportedWearingModes: [FULL_TORSO_ONE_PIECE, LAYERED_OUTER]
   riskLevel: LOW
@@ -34,7 +34,7 @@ poses:
     view: FRONT_THREE_QUARTER
     action: STATIC_STANDING
   framing: FULL_BODY
-  supportedCategories: [TOP, BODYSUIT, ONE_PIECE, OUTERWEAR]
+  supportedCategories: [BODYSUIT, COAT]
   supportedProductSubtypes: [BODYSUIT, COAT]
   supportedWearingModes: [FULL_TORSO_ONE_PIECE, LAYERED_OUTER]
   riskLevel: LOW
